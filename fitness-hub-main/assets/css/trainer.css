@@ -1,0 +1,164 @@
+/* Trainer Dashboard Styles */
+:root {
+    --trainer-primary: #4a6baf;
+    --trainer-secondary: #6c8fd4;
+    --trainer-success: #2ecc71;
+    --trainer-info: #3498db;
+    --trainer-warning: #f39c12;
+    --trainer-danger: #e74c3c;
+    --trainer-light: #f8f9fa;
+    --trainer-dark: #343a40;
+    --trainer-sidebar-bg: #2c3e50;
+    --trainer-sidebar-hover: #34495e;
+    --trainer-sidebar-active: #4a6baf;
+}
+
+/* Sidebar Styles */
+.trainer-sidebar {
+    background-color: var(--trainer-sidebar-bg);
+    min-height: 100vh;
+    padding: 20px 0;
+    position: fixed;
+    width: 250px;
+    z-index: 1000;
+}
+
+.trainer-sidebar .nav-link {
+    color: var(--trainer-light);
+    padding: 12px 20px;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.trainer-sidebar .nav-link:hover {
+    background-color: var(--trainer-sidebar-hover);
+    color: var(--trainer-light);
+}
+
+.trainer-sidebar .nav-link.active {
+    background-color: var(--trainer-sidebar-active);
+    color: var(--trainer-light);
+}
+
+.trainer-sidebar .nav-link i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Main Content Styles */
+.trainer-main {
+    margin-left: 250px;
+    padding: 20px;
+    min-height: 100vh;
+    background-color: #f5f6fa;
+}
+
+/* Card Styles */
+.trainer-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.trainer-card:hover {
+    transform: translateY(-5px);
+}
+
+.trainer-card .card-header {
+    background-color: white;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 15px 20px;
+}
+
+.trainer-card .card-body {
+    padding: 20px;
+}
+
+/* Stats Card Colors */
+.stats-card-primary {
+    background: linear-gradient(45deg, var(--trainer-primary), var(--trainer-secondary));
+}
+
+.stats-card-success {
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+}
+
+.stats-card-info {
+    background: linear-gradient(45deg, #2980b9, #3498db);
+}
+
+.stats-card-warning {
+    background: linear-gradient(45deg, #d35400, #f39c12);
+}
+
+/* Table Styles */
+.trainer-table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.trainer-table thead th {
+    background-color: var(--trainer-light);
+    border-bottom: 2px solid var(--trainer-primary);
+    color: var(--trainer-dark);
+    font-weight: 600;
+}
+
+.trainer-table tbody tr:hover {
+    background-color: rgba(74, 107, 175, 0.05);
+}
+
+/* Badge Styles */
+.trainer-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.badge-confirmed {
+    background-color: var(--trainer-success);
+    color: white;
+}
+
+.badge-pending {
+    background-color: var(--trainer-warning);
+    color: white;
+}
+
+.badge-cancelled {
+    background-color: var(--trainer-danger);
+    color: white;
+}
+
+/* Profile Section */
+.trainer-profile {
+    background: linear-gradient(135deg, var(--trainer-primary), var(--trainer-secondary));
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.trainer-profile img {
+    width: 100px;
+    height: 100px;
+    border: 3px solid white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .trainer-sidebar {
+        width: 100%;
+        position: relative;
+        min-height: auto;
+    }
+    
+    .trainer-main {
+        margin-left: 0;
+    }
+} 
